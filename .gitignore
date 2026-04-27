@@ -1,0 +1,18 @@
+# Байт-код Python
+__pycache__/
+*.py[cod]
+
+# Файлы данных (если не хотите отслеживать)
+# trainings.json
+
+# Виртуальное окружение
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
